@@ -2183,6 +2183,24 @@ transition:transform .35s ease, box-shadow .35s ease, border-color .35s ease;
       .sgb-printed-buy{width:100%}
     }
     .sgb-printed-video { margin-top: 24px; border-radius: 16px; }
+
+    /* Accesos independientes al ecosistema SGB. */
+    .sgb-apps-access{padding:22px 0 8px;scroll-margin-top:170px}
+    .sgb-apps-heading{display:flex;align-items:baseline;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;margin-bottom:12px}
+    .sgb-apps-heading h2{font-size:1.2rem;color:var(--gold-soft);letter-spacing:.01em}
+    .sgb-apps-heading p{font-size:.95rem;color:var(--muted)}
+    .sgb-apps-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+    .sgb-app-link{display:flex;flex-direction:column;justify-content:center;gap:4px;min-height:96px;min-width:0;padding:16px 20px;border:1px solid rgba(240,201,142,.40);border-radius:18px;background:linear-gradient(145deg,#1c1a20,#101017);color:var(--text);overflow-wrap:anywhere}
+    .sgb-app-link strong{font-size:1.05rem;line-height:1.4}
+    .sgb-app-link span{font-size:.9rem;line-height:1.5;color:var(--gold-soft)}
+    .sgb-app-link:hover{background:#29232a;border-color:var(--gold-soft)}
+    .sgb-app-link:focus-visible{outline:3px solid #9ac7ff;outline-offset:4px}
+    @media(max-width:760px){
+      .sgb-apps-access{padding-top:16px;scroll-margin-top:110px}
+      .sgb-apps-grid{grid-template-columns:1fr;gap:8px}
+      .sgb-app-link{min-height:76px;padding:12px 16px;border-radius:14px}
+      .sgb-apps-heading{gap:4px;margin-bottom:10px}
+    }
   </style>
 <!-- SGB ESCUDO CSS INICIO -->
 <link rel="stylesheet" href="/sgb-escudo-acceso.css">
@@ -2232,7 +2250,7 @@ transition:transform .35s ease, box-shadow .35s ease, border-color .35s ease;
       <nav class="nav-links" id="sgbNavLinks" aria-label="Navegación principal">
         <a class="active" href="#inicio">Inicio</a>
         <a href="#catalogo">Catálogo</a>
-        <a class="nav-app" href="https://catalogo-sgb-privado.budas4114.chatgpt.site/app#ayuda"><span>DESCARGAR APP SGB</span><small>SGB Lectores</small></a>
+        <a class="nav-app" href="#apps-sgb"><span>APLICACIONES SGB</span><small>Lectores · Seguridad · Accesibilidad</small></a>
         <a class="nav-audio" href="#audiobooks">Audiobooks</a>
         <a href="#destacado">Destacado</a>
         <a href="#autor">Autor</a>
@@ -2244,6 +2262,30 @@ transition:transform .35s ease, box-shadow .35s ease, border-color .35s ease;
 
 
   <main id="inicio">
+
+    <section class="sgb-apps-access" id="apps-sgb" aria-labelledby="sgb-apps-title">
+      <div class="container">
+        <div class="sgb-apps-heading">
+          <h2 id="sgb-apps-title">Aplicaciones SGB</h2>
+          <p>Lectura, protección y autonomía.</p>
+        </div>
+        <nav class="sgb-apps-grid" aria-label="Acceso a las aplicaciones SGB">
+          <a class="sgb-app-link" href="https://catalogo-sgb-privado.budas4114.chatgpt.site/app#ayuda">
+            <strong>SGB Lectores</strong>
+            <span>Abrir e instalar</span>
+          </a>
+          <a class="sgb-app-link" href="https://escudo.editorialsgb.com/#instalar">
+            <strong>SGB Escudo Digital</strong>
+            <span>Seguridad digital · Abrir e instalar</span>
+          </a>
+          <a class="sgb-app-link" href="/accesibilidad/">
+            <strong>SGB Accesibilidad</strong>
+            <span>Acceso e instalación · Prueba privada</span>
+          </a>
+        </nav>
+      </div>
+    </section>
+
     <section class="hero">
       <div class="container hero-box">
         <div class="hero-copy">
