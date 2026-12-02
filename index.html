@@ -2185,6 +2185,9 @@ transition:transform .35s ease, box-shadow .35s ease, border-color .35s ease;
     .sgb-printed-video { margin-top: 24px; border-radius: 16px; }
 
     /* Accesos independientes al ecosistema SGB. */
+    .sgb-unit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:12px}
+    .sgb-unit-note{font-size:1rem;line-height:1.6;color:var(--muted);margin:16px 0}
+    @media(max-width:760px){.sgb-unit-grid{grid-template-columns:1fr}}
     .sgb-apps-access{padding:22px 0 8px;scroll-margin-top:170px}
     .sgb-apps-heading{display:flex;align-items:baseline;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;margin-bottom:12px}
     .sgb-apps-heading h2{font-size:1.2rem;color:var(--gold-soft);letter-spacing:.01em}
@@ -2250,7 +2253,7 @@ transition:transform .35s ease, box-shadow .35s ease, border-color .35s ease;
       <nav class="nav-links" id="sgbNavLinks" aria-label="Navegación principal">
         <a class="active" href="#inicio">Inicio</a>
         <a href="#catalogo">Catálogo</a>
-        <a class="nav-app" href="#apps-sgb"><span>APLICACIONES SGB</span><small>Lectores · Seguridad · Accesibilidad</small></a>
+        <a class="nav-app" href="/tecnologia/"><span>SGB TECNOLOGÍA</span><small>Innovación con propósito humano</small></a>
         <a class="nav-audio" href="#audiobooks">Audiobooks</a>
         <a href="#destacado">Destacado</a>
         <a href="#autor">Autor</a>
@@ -2266,10 +2269,10 @@ transition:transform .35s ease, box-shadow .35s ease, border-color .35s ease;
     <section class="sgb-apps-access" id="apps-sgb" aria-labelledby="sgb-apps-title">
       <div class="container">
         <div class="sgb-apps-heading">
-          <h2 id="sgb-apps-title">Aplicaciones SGB</h2>
-          <p>Lectura, protección y autonomía.</p>
+          <h2 id="sgb-apps-title">Un ecosistema. Dos caminos.</h2>
+          <p>Editorial SGB · SGB Tecnología</p>
         </div>
-        <nav class="sgb-apps-grid" aria-label="Acceso a las aplicaciones SGB">
+        <div class="sgb-unit-grid"><a class="sgb-app-link" href="#catalogo"><strong>Editorial SGB — Historias que sanan</strong><span>Libros, literatura y cultura · Explorar catálogo</span></a><a class="sgb-app-link" href="/tecnologia/"><strong>SGB Tecnología</strong><span>Innovación con propósito humano · Conocer la unidad</span></a></div><p class="sgb-unit-note">No necesitás comprar libros para acceder a las aplicaciones, ni adquirir una aplicación para explorar el catálogo.</p><nav class="sgb-apps-grid" aria-label="Acceso a las aplicaciones SGB">
           <a class="sgb-app-link" href="https://catalogo-sgb-privado.budas4114.chatgpt.site/app#ayuda">
             <strong>SGB Lectores</strong>
             <span>Abrir e instalar</span>
@@ -2280,7 +2283,7 @@ transition:transform .35s ease, box-shadow .35s ease, border-color .35s ease;
           </a>
           <a class="sgb-app-link" href="/accesibilidad/">
             <strong>SGB Accesibilidad</strong>
-            <span>Acceso e instalación · Prueba privada</span>
+            <span>Próximamente · En preparación para su lanzamiento</span>
           </a>
         </nav>
       </div>
@@ -2982,5 +2985,6 @@ Facebook Oficial
 </body>
   
 </html>
+
 
 
